@@ -69,7 +69,7 @@ python scripts/check_all.py
 ## 目录结构
 
 ```
-course_starter/
+shahe-campus-cat/
 ├── README.md                    本文件
 ├── CLAUDE.md / AGENTS.md        给 AI agent 的项目规范（内容一致，勿删勿改）
 ├── course.config.json           检查阈值（教师维护）
